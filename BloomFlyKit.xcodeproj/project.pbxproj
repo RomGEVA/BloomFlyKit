@@ -1,0 +1,579 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		74EA5E672E5711BF004CFE40 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5E5D2E5711BF004CFE40 /* AppDelegate.swift */; };
+		74EA5E682E5711BF004CFE40 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5E642E5711BF004CFE40 /* SceneDelegate.swift */; };
+		74EA5E692E5711BF004CFE40 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5E652E5711BF004CFE40 /* ViewController.swift */; };
+		74EA5E6A2E5711BF004CFE40 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74EA5E5E2E5711BF004CFE40 /* Assets.xcassets */; };
+		74EA5E6C2E5711BF004CFE40 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74EA5E612E5711BF004CFE40 /* LaunchScreen.storyboard */; };
+		74EA5E6D2E5711BF004CFE40 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74EA5E632E5711BF004CFE40 /* Main.storyboard */; };
+		74EA5EB12E571A91004CFE40 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5E9D2E571A91004CFE40 /* AchievementsView.swift */; };
+		74EA5EB22E571A91004CFE40 /* AchievementSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5E9E2E571A91004CFE40 /* AchievementSystem.swift */; };
+		74EA5EB32E571A91004CFE40 /* ColorInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5E9F2E571A91004CFE40 /* ColorInfo.swift */; };
+		74EA5EB42E571A91004CFE40 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA02E571A91004CFE40 /* ContentView.swift */; };
+		74EA5EB52E571A91004CFE40 /* CustomBackButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA12E571A91004CFE40 /* CustomBackButton.swift */; };
+		74EA5EB62E571A91004CFE40 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA22E571A91004CFE40 /* GameScene.swift */; };
+		74EA5EB72E571A91004CFE40 /* GameSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA32E571A91004CFE40 /* GameSettings.swift */; };
+		74EA5EB82E571A91004CFE40 /* GameStatsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA42E571A91004CFE40 /* GameStatsManager.swift */; };
+		74EA5EB92E571A91004CFE40 /* GameViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA52E571A91004CFE40 /* GameViews.swift */; };
+		74EA5EBA2E571A91004CFE40 /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA62E571A91004CFE40 /* GuideView.swift */; };
+		74EA5EBB2E571A91004CFE40 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA72E571A91004CFE40 /* HomeView.swift */; };
+		74EA5EBC2E571A91004CFE40 /* LevelManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA82E571A91004CFE40 /* LevelManager.swift */; };
+		74EA5EBD2E571A91004CFE40 /* LevelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EA92E571A91004CFE40 /* LevelsView.swift */; };
+		74EA5EBE2E571A91004CFE40 /* MiniGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EAA2E571A91004CFE40 /* MiniGameView.swift */; };
+		74EA5EBF2E571A91004CFE40 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EAB2E571A91004CFE40 /* SettingsView.swift */; };
+		74EA5EC02E571A91004CFE40 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EAC2E571A91004CFE40 /* StatisticsView.swift */; };
+		74EA5EC12E571A91004CFE40 /* TestCompilation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EAD2E571A91004CFE40 /* TestCompilation.swift */; };
+		74EA5EC22E571A91004CFE40 /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EAE2E571A91004CFE40 /* ThemeManager.swift */; };
+		74EA5EC32E571A91004CFE40 /* ThemeSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5EAF2E571A91004CFE40 /* ThemeSelectorView.swift */; };
+		74EA5EC62E571AD5004CFE40 /* OneSignalExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 74EA5EC52E571AD5004CFE40 /* OneSignalExtension */; };
+		74EA5EC82E571AD5004CFE40 /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = 74EA5EC72E571AD5004CFE40 /* OneSignalFramework */; };
+		74EA5ECA2E571AD5004CFE40 /* OneSignalInAppMessages in Frameworks */ = {isa = PBXBuildFile; productRef = 74EA5EC92E571AD5004CFE40 /* OneSignalInAppMessages */; };
+		74EA5ECC2E571AD5004CFE40 /* OneSignalLocation in Frameworks */ = {isa = PBXBuildFile; productRef = 74EA5ECB2E571AD5004CFE40 /* OneSignalLocation */; };
+		74EA5ED12E571AE9004CFE40 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5ECE2E571AE9004CFE40 /* InternetViewController.swift */; };
+		74EA5ED22E571AE9004CFE40 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5ECF2E571AE9004CFE40 /* LoaderViewController.swift */; };
+		74EA5ED32E571AE9004CFE40 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EA5ECD2E571AE9004CFE40 /* CheckLink.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		23C970AB61E9EF8B2BF75C99 /* Pods-BloomFlyKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BloomFlyKit.debug.xcconfig"; path = "Target Support Files/Pods-BloomFlyKit/Pods-BloomFlyKit.debug.xcconfig"; sourceTree = "<group>"; };
+		4FD5E8F7803FDE0ADE9DC2F0 /* Pods-BloomFlyKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BloomFlyKit.release.xcconfig"; path = "Target Support Files/Pods-BloomFlyKit/Pods-BloomFlyKit.release.xcconfig"; sourceTree = "<group>"; };
+		74EA5E432E5711AD004CFE40 /* BloomFlyKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BloomFlyKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		74EA5E5D2E5711BF004CFE40 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		74EA5E5E2E5711BF004CFE40 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74EA5E5F2E5711BF004CFE40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		74EA5E602E5711BF004CFE40 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		74EA5E622E5711BF004CFE40 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		74EA5E642E5711BF004CFE40 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		74EA5E652E5711BF004CFE40 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		74EA5E9D2E571A91004CFE40 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		74EA5E9E2E571A91004CFE40 /* AchievementSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementSystem.swift; sourceTree = "<group>"; };
+		74EA5E9F2E571A91004CFE40 /* ColorInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorInfo.swift; sourceTree = "<group>"; };
+		74EA5EA02E571A91004CFE40 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74EA5EA12E571A91004CFE40 /* CustomBackButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomBackButton.swift; sourceTree = "<group>"; };
+		74EA5EA22E571A91004CFE40 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		74EA5EA32E571A91004CFE40 /* GameSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSettings.swift; sourceTree = "<group>"; };
+		74EA5EA42E571A91004CFE40 /* GameStatsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStatsManager.swift; sourceTree = "<group>"; };
+		74EA5EA52E571A91004CFE40 /* GameViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViews.swift; sourceTree = "<group>"; };
+		74EA5EA62E571A91004CFE40 /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
+		74EA5EA72E571A91004CFE40 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		74EA5EA82E571A91004CFE40 /* LevelManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelManager.swift; sourceTree = "<group>"; };
+		74EA5EA92E571A91004CFE40 /* LevelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelsView.swift; sourceTree = "<group>"; };
+		74EA5EAA2E571A91004CFE40 /* MiniGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniGameView.swift; sourceTree = "<group>"; };
+		74EA5EAB2E571A91004CFE40 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		74EA5EAC2E571A91004CFE40 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		74EA5EAD2E571A91004CFE40 /* TestCompilation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestCompilation.swift; sourceTree = "<group>"; };
+		74EA5EAE2E571A91004CFE40 /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		74EA5EAF2E571A91004CFE40 /* ThemeSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeSelectorView.swift; sourceTree = "<group>"; };
+		74EA5ECD2E571AE9004CFE40 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		74EA5ECE2E571AE9004CFE40 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		74EA5ECF2E571AE9004CFE40 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		74EA5ED42E571E72004CFE40 /* BloomFlyKit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BloomFlyKit.entitlements; sourceTree = "<group>"; };
+		D4725026DA1DF5ABF9F08D42 /* Pods_BloomFlyKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BloomFlyKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		74EA5E402E5711AD004CFE40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74EA5ECA2E571AD5004CFE40 /* OneSignalInAppMessages in Frameworks */,
+				74EA5EC82E571AD5004CFE40 /* OneSignalFramework in Frameworks */,
+				74EA5ECC2E571AD5004CFE40 /* OneSignalLocation in Frameworks */,
+				74EA5EC62E571AD5004CFE40 /* OneSignalExtension in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4833431A77BDA419B8599F21 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				23C970AB61E9EF8B2BF75C99 /* Pods-BloomFlyKit.debug.xcconfig */,
+				4FD5E8F7803FDE0ADE9DC2F0 /* Pods-BloomFlyKit.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		74EA5E3A2E5711AD004CFE40 = {
+			isa = PBXGroup;
+			children = (
+				74EA5E662E5711BF004CFE40 /* BloomFlyKit */,
+				74EA5E442E5711AD004CFE40 /* Products */,
+				4833431A77BDA419B8599F21 /* Pods */,
+				FBD69C83C5D1E27647ADDA11 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		74EA5E442E5711AD004CFE40 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				74EA5E432E5711AD004CFE40 /* BloomFlyKit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74EA5E662E5711BF004CFE40 /* BloomFlyKit */ = {
+			isa = PBXGroup;
+			children = (
+				74EA5ED42E571E72004CFE40 /* BloomFlyKit.entitlements */,
+				74EA5EB02E571A91004CFE40 /* View */,
+				74EA5E5D2E5711BF004CFE40 /* AppDelegate.swift */,
+				74EA5E5E2E5711BF004CFE40 /* Assets.xcassets */,
+				74EA5E5F2E5711BF004CFE40 /* Info.plist */,
+				74EA5E612E5711BF004CFE40 /* LaunchScreen.storyboard */,
+				74EA5E632E5711BF004CFE40 /* Main.storyboard */,
+				74EA5E642E5711BF004CFE40 /* SceneDelegate.swift */,
+				74EA5E652E5711BF004CFE40 /* ViewController.swift */,
+			);
+			path = BloomFlyKit;
+			sourceTree = "<group>";
+		};
+		74EA5EB02E571A91004CFE40 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				74EA5E9D2E571A91004CFE40 /* AchievementsView.swift */,
+				74EA5E9E2E571A91004CFE40 /* AchievementSystem.swift */,
+				74EA5E9F2E571A91004CFE40 /* ColorInfo.swift */,
+				74EA5EA02E571A91004CFE40 /* ContentView.swift */,
+				74EA5EA12E571A91004CFE40 /* CustomBackButton.swift */,
+				74EA5EA22E571A91004CFE40 /* GameScene.swift */,
+				74EA5EA32E571A91004CFE40 /* GameSettings.swift */,
+				74EA5EA42E571A91004CFE40 /* GameStatsManager.swift */,
+				74EA5EA52E571A91004CFE40 /* GameViews.swift */,
+				74EA5EA62E571A91004CFE40 /* GuideView.swift */,
+				74EA5EA72E571A91004CFE40 /* HomeView.swift */,
+				74EA5EA82E571A91004CFE40 /* LevelManager.swift */,
+				74EA5EA92E571A91004CFE40 /* LevelsView.swift */,
+				74EA5EAA2E571A91004CFE40 /* MiniGameView.swift */,
+				74EA5EAB2E571A91004CFE40 /* SettingsView.swift */,
+				74EA5EAC2E571A91004CFE40 /* StatisticsView.swift */,
+				74EA5EAD2E571A91004CFE40 /* TestCompilation.swift */,
+				74EA5EAE2E571A91004CFE40 /* ThemeManager.swift */,
+				74EA5EAF2E571A91004CFE40 /* ThemeSelectorView.swift */,
+				74EA5ED02E571AE9004CFE40 /* LoadingView */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		74EA5ED02E571AE9004CFE40 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				74EA5ECD2E571AE9004CFE40 /* CheckLink.swift */,
+				74EA5ECE2E571AE9004CFE40 /* InternetViewController.swift */,
+				74EA5ECF2E571AE9004CFE40 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		FBD69C83C5D1E27647ADDA11 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D4725026DA1DF5ABF9F08D42 /* Pods_BloomFlyKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		74EA5E422E5711AD004CFE40 /* BloomFlyKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74EA5E562E5711AE004CFE40 /* Build configuration list for PBXNativeTarget "BloomFlyKit" */;
+			buildPhases = (
+				D53541E075F83A989E2CD93B /* [CP] Check Pods Manifest.lock */,
+				74EA5E3F2E5711AD004CFE40 /* Sources */,
+				74EA5E402E5711AD004CFE40 /* Frameworks */,
+				74EA5E412E5711AD004CFE40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BloomFlyKit;
+			productName = BloomFlyKit;
+			productReference = 74EA5E432E5711AD004CFE40 /* BloomFlyKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		74EA5E3B2E5711AD004CFE40 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					74EA5E422E5711AD004CFE40 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 74EA5E3E2E5711AD004CFE40 /* Build configuration list for PBXProject "BloomFlyKit" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 74EA5E3A2E5711AD004CFE40;
+			packageReferences = (
+				74EA5EC42E571AD5004CFE40 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */,
+			);
+			productRefGroup = 74EA5E442E5711AD004CFE40 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				74EA5E422E5711AD004CFE40 /* BloomFlyKit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		74EA5E412E5711AD004CFE40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74EA5E6A2E5711BF004CFE40 /* Assets.xcassets in Resources */,
+				74EA5E6C2E5711BF004CFE40 /* LaunchScreen.storyboard in Resources */,
+				74EA5E6D2E5711BF004CFE40 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D53541E075F83A989E2CD93B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BloomFlyKit-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		74EA5E3F2E5711AD004CFE40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74EA5E672E5711BF004CFE40 /* AppDelegate.swift in Sources */,
+				74EA5E682E5711BF004CFE40 /* SceneDelegate.swift in Sources */,
+				74EA5ED12E571AE9004CFE40 /* InternetViewController.swift in Sources */,
+				74EA5ED22E571AE9004CFE40 /* LoaderViewController.swift in Sources */,
+				74EA5ED32E571AE9004CFE40 /* CheckLink.swift in Sources */,
+				74EA5EB12E571A91004CFE40 /* AchievementsView.swift in Sources */,
+				74EA5EB22E571A91004CFE40 /* AchievementSystem.swift in Sources */,
+				74EA5EB32E571A91004CFE40 /* ColorInfo.swift in Sources */,
+				74EA5EB42E571A91004CFE40 /* ContentView.swift in Sources */,
+				74EA5EB52E571A91004CFE40 /* CustomBackButton.swift in Sources */,
+				74EA5EB62E571A91004CFE40 /* GameScene.swift in Sources */,
+				74EA5EB72E571A91004CFE40 /* GameSettings.swift in Sources */,
+				74EA5EB82E571A91004CFE40 /* GameStatsManager.swift in Sources */,
+				74EA5EB92E571A91004CFE40 /* GameViews.swift in Sources */,
+				74EA5EBA2E571A91004CFE40 /* GuideView.swift in Sources */,
+				74EA5EBB2E571A91004CFE40 /* HomeView.swift in Sources */,
+				74EA5EBC2E571A91004CFE40 /* LevelManager.swift in Sources */,
+				74EA5EBD2E571A91004CFE40 /* LevelsView.swift in Sources */,
+				74EA5EBE2E571A91004CFE40 /* MiniGameView.swift in Sources */,
+				74EA5EBF2E571A91004CFE40 /* SettingsView.swift in Sources */,
+				74EA5EC02E571A91004CFE40 /* StatisticsView.swift in Sources */,
+				74EA5EC12E571A91004CFE40 /* TestCompilation.swift in Sources */,
+				74EA5EC22E571A91004CFE40 /* ThemeManager.swift in Sources */,
+				74EA5EC32E571A91004CFE40 /* ThemeSelectorView.swift in Sources */,
+				74EA5E692E5711BF004CFE40 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		74EA5E612E5711BF004CFE40 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74EA5E602E5711BF004CFE40 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		74EA5E632E5711BF004CFE40 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74EA5E622E5711BF004CFE40 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		74EA5E572E5711AE004CFE40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 23C970AB61E9EF8B2BF75C99 /* Pods-BloomFlyKit.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BloomFlyKit/BloomFlyKit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BloomFlyKit/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bloomfly442.ww3e;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		74EA5E582E5711AE004CFE40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4FD5E8F7803FDE0ADE9DC2F0 /* Pods-BloomFlyKit.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BloomFlyKit/BloomFlyKit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BloomFlyKit/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bloomfly442.ww3e;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		74EA5E592E5711AE004CFE40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		74EA5E5A2E5711AE004CFE40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		74EA5E3E2E5711AD004CFE40 /* Build configuration list for PBXProject "BloomFlyKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74EA5E592E5711AE004CFE40 /* Debug */,
+				74EA5E5A2E5711AE004CFE40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		74EA5E562E5711AE004CFE40 /* Build configuration list for PBXNativeTarget "BloomFlyKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74EA5E572E5711AE004CFE40 /* Debug */,
+				74EA5E582E5711AE004CFE40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		74EA5EC42E571AD5004CFE40 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-iOS-SDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.2.14;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		74EA5EC52E571AD5004CFE40 /* OneSignalExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 74EA5EC42E571AD5004CFE40 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalExtension;
+		};
+		74EA5EC72E571AD5004CFE40 /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 74EA5EC42E571AD5004CFE40 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalFramework;
+		};
+		74EA5EC92E571AD5004CFE40 /* OneSignalInAppMessages */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 74EA5EC42E571AD5004CFE40 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalInAppMessages;
+		};
+		74EA5ECB2E571AD5004CFE40 /* OneSignalLocation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 74EA5EC42E571AD5004CFE40 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalLocation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 74EA5E3B2E5711AD004CFE40 /* Project object */;
+}
